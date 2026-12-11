@@ -1,0 +1,14 @@
+name: bqala_app
+description: A grocery store app
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  mobile_scanner: ^5.1.1
+  intl: ^0.19.0
